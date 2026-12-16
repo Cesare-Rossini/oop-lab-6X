@@ -1,5 +1,6 @@
 package it.unibo.collections;
 import java.util.ArrayList; //added by me
+import java.util.Collections;
 import java.util.HashMap;
 import java.util.LinkedList; //added by me
 import java.util.List;
@@ -134,18 +135,20 @@ public final class UseListsAndMaps {
          */
 
         Map<String, Long> worldMap = new HashMap<String, Long>();
-        worldMap.put("Africa", 1110635000L);        
-        worldMap.put("Americas", 972005000L);
+        worldMap.put("Africa", 1_110_635_000L);        
+        worldMap.put("Americas", 972_005_000L);
         worldMap.put("Antarctica", 0L);
-        worldMap.put("Asia", 429872300L);
-        worldMap.put("Africa", 742452000L);
-        worldMap.put("Africa", 38304000L);
-
+        worldMap.put("Asia", 4_298_723_000L);
+        worldMap.put("Africa", 742_452_000L);
+        worldMap.put("Africa", 38_304_000L);
 
         /*
          * 8) Compute the population of the world
          */
-
-        //TODO: fai questo esercizio bro
+        long worldPopulation = 0;
+        for (final long population : worldMap.values()) {
+            worldPopulation += population;
+        }
+        IO.println("We are about " + worldPopulation);
     }
 }
